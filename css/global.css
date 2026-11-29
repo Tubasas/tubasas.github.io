@@ -108,3 +108,14 @@ footer {
     transform: translate(4px, 4px);
     box-shadow: 0 0 0 0;
 }
+
+.info-icon {
+    max-width: 128px;
+    pointer-events: none;
+}
+
+.info-text {
+    color: var(--grey);
+    text-transform: uppercase;
+    font-weight: bold;
+}
