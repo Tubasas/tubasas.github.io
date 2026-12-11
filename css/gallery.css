@@ -31,6 +31,7 @@
 .photo-gallery-item {
     display: block;
     min-width: 0;
+    max-width: 1024px;
     align-self: start;
     overflow: hidden;
     /* border: 1px solid rgb(52 52 52 / 12%);
