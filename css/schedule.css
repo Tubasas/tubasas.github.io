@@ -22,3 +22,26 @@
 .local-time {
     color: var(--accent-color);
 }
+
+.stream-box {
+    border-color: var(--primary-color);
+    box-shadow: 4px 4px 0 #B5FFF0;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.stream-box:hover,
+.stream-box:focus-visible {
+    transform: translate(-2px, -2px);
+    box-shadow: 6px 6px 0 0 #B5FFF0;
+}
+
+.stream-box:active {
+    transform: translate(4px, 4px);
+    box-shadow: 0 0 0 0 white;
+}
+
+.stream-heading {
+    color: var(--primary-color-dark);
+    font-family: 'Gabarito', sans-serif;
+}
+
