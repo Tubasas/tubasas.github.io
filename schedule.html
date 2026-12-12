@@ -4,7 +4,26 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="google-site-verification" content="KhSfjtO_SvuZ1hvNtPJ66T-yvJ_QQFhrDtO1UyNuAXo" />
+
+    <!-- Primary Meta Tags -->
     <title>Tubasas's Schedule</title>
+    <meta name="title" content="Tubasas's Schedule" />
+    <meta name="description" content="View Tubasas's upcoming stream schedules on YouTube here!" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://tubasas.github.io/schedule" />
+    <meta property="og:title" content="Tubasas's Schedule" />
+    <meta property="og:description" content="View Tubasas's upcoming stream schedules on YouTube here!" />
+
+    <!-- X (Twitter) -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://tubasas.github.io/schedule" />
+    <meta property="twitter:title" content="Tubasas's Schedule" />
+    <meta property="twitter:description" content="View Tubasas's upcoming stream schedules on YouTube here!" />
+
+    <!-- Meta Tags Generated with https://metatags.io -->
+
     <!-- FONTS -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -247,7 +266,7 @@
                                 </div>
                                 <div class="col">
                                     <div class="time-stack local-time fs-5">
-                                        <span class="font-figtree fw-bold text-uppercase">Local Time</span>
+                                        <span class="font-figtree fw-bold text-uppercase">Your Time</span>
                                         <time class="time-clock font-tiltwarp fs-1"></time>
                                         <time class="time-date fs-5"></time>
                                         <span class="time-zone fs-5"></span>
@@ -262,9 +281,41 @@
         <br>
         <section>
             <div class="container-fluid">
-                <div class="default-box p-5 text-center">
-                    <img src="images/info.webp" class="info-icon">
-                    <h5 class="info-text pt-2">No streams planned as of late, <br> check back at a later time!</h5>
+                <div class="default-box p-3">
+                    <p>Click on a stream card to get you to the scheduled YouTube stream!</p>
+                    <a href="" style="text-decoration: none; color: inherit">
+                        <div class="default-box stream-box p-3" data-streamDateTime="2026-12-26T21:00:00+08:00">
+                            <h3 class="stream-heading pb-2">【Human Resource Machine】Learn to Program with Me in This Puzzle Game! (EN/FIL/CEB)</h3>
+                            <div class="row row-cols-1 row-cols-md-2 row-cols-md-3 g-3">
+                                <div class="col-auto">
+                                    <div class="time-stack fs-5">
+                                        <span class="font-figtree text-uppercase stream-my-timezone">UTC+08, PHT</span>
+                                        <time class="font-tiltwarp fs-1 stream-my-time"></time>
+                                        <span class="font-figtree fw-bold fs-5 stream-my-date"></span>
+                                        <span class="fs-5"></span>
+                                    </div>
+                                </div>
+                                <div class="col-auto">
+                                    <div class="time-stack fs-5">
+                                        <span class="font-figtree text-uppercase stream-UTC-timezone">UTC</span>
+                                        <time class="font-tiltwarp fs-1 stream-UTC-time"></time>
+                                        <span class="font-figtree fw-bold fs-5 stream-local-date"></span>
+                                    </div>
+                                </div>
+                                <div class="col-auto">                                
+                                    <div class="time-stack local-time fs-5">
+                                        <span class="font-figtree text-uppercase stream-local-timezone">YOUR TIME</span>
+                                        <time class="font-tiltwarp fs-1 stream-local-time"></time>
+                                        <span class="font-figtree fw-bold fs-5 stream-my-date"></span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                    <div class="text-center pt-5 pb-4">
+                        <img src="images/info.webp" class="info-icon">
+                        <!--<h5 class="info-text pt-2">No streams planned as of late, <br> check back at a later time!</h5>-->
+                    </div>
                 </div>
             </div>
         </section>
