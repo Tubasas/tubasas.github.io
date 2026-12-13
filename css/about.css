@@ -48,6 +48,17 @@ main {
     z-index: 1;
 }
 
+.database-entry-button {
+    --button-shadow: #C3D8DB;
+    --background-color: var(--accent-color);
+    --highlight-color: #66e1f4;
+}
+
+.database-entry-button img {
+    position: relative;
+    bottom: 2px;
+}
+
 .spec-box {
     --shadow-color: #C3D8DB;
     --border-color: #98B7C2;
