@@ -258,9 +258,23 @@ body.menu-open .menu-close-btn {
     background-color: var(--background-color);
 }
 
+.social-link-x {
+    --social-shadow: #BBBBBB;
+    --background-color: #000000;
+    --highlight-color: #333333;
+    background-color: var(--background-color);
+}
+
+.social-link-vtsocial {
+    --social-shadow: #ffcbdf;
+    --background-color: #FF95BE;
+    --highlight-color: #ffb2d0;
+    background-color: var(--background-color);
+}
+
 .social-link-kofi {
-    --background-color: #202020;
-    --highlight-color: #363531;
+    --background-color: #FF6433;
+    --highlight-color: #ff7e57;
     background-color: var(--background-color);
 }
 
