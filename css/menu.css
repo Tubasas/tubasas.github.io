@@ -258,10 +258,10 @@ body.menu-open .menu-close-btn {
     background-color: var(--background-color);
 }
 
-.social-link-x {
-    --social-shadow: #BBBBBB;
-    --background-color: #000000;
-    --highlight-color: #333333;
+.social-link-twitch {
+    --social-shadow: #cfcfff;
+    --background-color: #9146FF;
+    --highlight-color: #aa71ff;
     background-color: var(--background-color);
 }
 
@@ -273,8 +273,8 @@ body.menu-open .menu-close-btn {
 }
 
 .social-link-kofi {
-    --background-color: #FF6433;
-    --highlight-color: #ff7e57;
+    --background-color: #202020;
+    --highlight-color: #363531;
     background-color: var(--background-color);
 }
 
