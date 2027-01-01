@@ -54,7 +54,7 @@ const lightboxCharacterSheet = new PhotoSwipeLightbox({
 
 if (galleryElementArt) {
     const resizeObserver = new ResizeObserver((entries) => {
-        const styles = getComputedStyle(galleryElementCharacter);
+        const styles = getComputedStyle(galleryElementArt);
         const rowHeight = parseFloat(styles.gridAutoRows);
         const rowGap = parseFloat(styles.rowGap);
 
@@ -65,7 +65,7 @@ if (galleryElementArt) {
         }
     });
 
-    galleryElementCharacter.querySelectorAll('.photo-gallery-item').forEach((item) => {
+    galleryElementArt.querySelectorAll('.photo-gallery-item').forEach((item) => {
         resizeObserver.observe(item);
     });
 }
